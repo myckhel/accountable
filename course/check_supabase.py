@@ -17,6 +17,8 @@ import sys
 from importlib import import_module
 from pathlib import Path
 
+import utils.transport
+import utils.session
 # uv installs these three from the list at the top of this file, not into the project.
 # A plain import fails the project's type check where the project doesn't have them,
 # and a skip comment fails it where the project does, so this file loads them by name.
