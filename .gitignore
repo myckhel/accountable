@@ -1,4 +1,6 @@
 # Environment and secrets
+.env
+.env.*
 !.env.example
 *.pem
 *.key
@@ -62,6 +64,7 @@ supabase/.branches/
 
 # Editors and OS
 .idea/
+.vscode/*
 !.vscode/extensions.json
 !.vscode/settings.json
 .DS_Store
@@ -74,4 +77,3 @@ Thumbs.db
 logs/
 *.log
 tmp/
-config.bat
